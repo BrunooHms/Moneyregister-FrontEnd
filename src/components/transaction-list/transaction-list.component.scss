@@ -1,0 +1,49 @@
+.table-transaction {
+    width: 100%;
+    border-spacing: 0 8px;
+}
+
+.table-transaction tr {
+    background-color: rgb(39, 39, 39);
+    color: white;
+    height: 3.5em;
+}
+
+.table-transaction td {
+    padding: 12px 16px;
+}
+
+.button-page {
+    display: flex;
+    justify-content: center;  
+    align-items: center;                 
+    margin-top: 5px;         
+}
+
+.td-left {
+    text-align: right;
+}
+
+.price-entry {
+    color: #00B37E; 
+    
+  }
+  
+  .price-exit {
+    color: #F75A68; 
+  }
+
+.icon-click {
+    cursor: pointer;
+}
+
+.icon-click:hover {
+    opacity: 0.7; 
+  }
+
+.margin-r {
+    margin-right: 10px;
+}
+
+  
+

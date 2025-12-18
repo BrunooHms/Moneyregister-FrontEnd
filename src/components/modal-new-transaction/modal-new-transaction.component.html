@@ -1,0 +1,59 @@
+<form #form="ngForm" class="form-modal" autocomplete="off">
+<div class="modal">
+    <h3>{{ isEditing ? 'Editar Transação' : 'Nova Transação' }}</h3> 
+
+    <button mat-icon-button class="btn-close" (click)="close()">
+        <mat-icon>close</mat-icon>
+    </button>
+
+    <div class="text-buttons-description">
+
+        <mat-form-field appearance="outline" class="search-field">
+            <mat-label>Descrição</mat-label>
+            <input matInput [(ngModel)]="description" required name="description">
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="search-field">
+            <mat-label>Preço (R$)</mat-label>
+            <input matInput onlyNumbers currencyMask [(ngModel)]="price" required name="price">
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="search-field">
+            <mat-label>Categoria</mat-label>
+            <input matInput [(ngModel)]="category" required name="category">
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="search-field">
+            <mat-label>Escolha uma data</mat-label>
+            <input matInput [matDatepicker]="picker" [(ngModel)]="date" required name="date">
+            <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+            <mat-datepicker #picker></mat-datepicker>
+        </mat-form-field>
+
+    </div>
+
+    
+    <div class="btn-transaction-type">
+        <button mat-flat-button 
+        class="btn-type"  
+        [class.theme-bg]="isThemeEntry"
+        (click)="type = 'entrada'; toggleBackground('entry')">
+            <mat-icon>arrow_upward</mat-icon>
+            Entrada
+        </button>
+    
+
+        <button mat-flat-button 
+        class="btn-type" 
+        [class.theme-bg]="isThemeExit"
+        (click)="type = 'saida'; toggleBackground('exit')">
+            <mat-icon>arrow_downward</mat-icon>
+            Saida
+        </button>
+    </div>
+
+
+    <button mat-flat-button class="btn-register" (click)="register()" [disabled]="!form.valid">{{ isEditing ? 'Salvar Alterações' : 'Cadastrar' }}</button>
+    
+</div>
+</form>

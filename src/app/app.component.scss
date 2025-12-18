@@ -1,0 +1,39 @@
+.container {
+    width: 65em;
+    height: 43em;
+}
+
+.new-transaction {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    width: 100%;
+  }
+  
+  .title {
+    display: flex;
+    align-items: center;
+  }
+  
+  .title-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+  }
+  
+  .logo {
+    width: 4em;
+    height: auto;
+    
+  }
+
+.cards-values {
+  margin-top: 3em;
+  display: flex;
+  justify-content: space-between;
+}
+
+.search {
+  margin-top: 2em;
+}

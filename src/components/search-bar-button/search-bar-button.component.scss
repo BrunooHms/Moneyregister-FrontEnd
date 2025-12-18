@@ -1,0 +1,23 @@
+:host ::ng-deep .mdc-floating-label,
+:host ::ng-deep .mat-mdc-floating-label {
+  font-size: 12px !important;
+  padding-bottom: 15px;
+
+}
+
+:host ::ng-deep .mdc-text-field {
+    width: 55em !important;
+    height: 2.5em;
+
+}
+
+.search {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-search {
+  border-radius: 6px !important;
+}
+  
+ 

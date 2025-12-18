@@ -1,0 +1,29 @@
+
+.card {
+    width: 20em;
+    height: 7em;
+    background: #242323;         /* ou a cor que você estiver usando */
+    padding: 16px;            /* afasta o texto das bordas */
+    border-radius: 12px;      /* bordas arredondadas */
+    display: flex;            /* organiza o conteúdo em coluna */
+    flex-direction: column;
+}
+
+.card .title {
+    font-size: 14px;        
+    margin-bottom: 6px;       
+    color: white;
+}
+
+.card .value {
+    font-size: 24px;          
+    font-weight: bold;
+    margin-top: 1em;
+    color: #ffffff;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
