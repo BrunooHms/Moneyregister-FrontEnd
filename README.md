@@ -1,59 +1,72 @@
-# MoneyRegister
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.6.
+# 📌 MoneyRegister Frontend
 
-## Development server
+Aplicação frontend desenvolvida em Angular para gerenciamento de transações financeiras, consumindo uma API REST construída com Spring Boot.
 
-To start a local development server, run:
+O projeto tem foco em boas práticas, organização de código e simulação de um ambiente profissional full stack.
 
-```bash
-ng serve
-```
+## 🚀 Tecnologias Utilizadas
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Angular
 
-## Code scaffolding
+TypeScript
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Angular Material
 
-```bash
-ng generate component component-name
-```
+RxJS
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+HTML / SCSS
 
-```bash
-ng generate --help
-```
+## 🎯 Funcionalidades
 
-## Building
+Cadastro de transações (entrada e saída)
 
-To build the project run:
+Edição de transações
 
-```bash
-ng build
-```
+Exclusão de transações
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Paginação de resultados
 
-## Running unit tests
+Filtro por descrição
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Cálculo automático de totais (entrada, saída e saldo)
 
-```bash
-ng test
-```
+## 🧱 Arquitetura
 
-## Running end-to-end tests
+A aplicação segue uma separação clara de responsabilidades:
 
-For end-to-end (e2e) testing, run:
+Components: interface e interação do usuário
 
-```bash
-ng e2e
-```
+Services: comunicação com a API
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Models: tipagem das entidades
 
-## Additional Resources
+Directives: comportamentos reutilizáveis
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Angular Material: componentes de UI
+
+## 🔗 Integração com Backend
+
+O frontend consome a seguinte API:
+
+http://localhost:8080
+
+
+## Principais endpoints utilizados:
+
+GET /transactions
+
+POST /transactions
+
+PUT /transactions/{id}
+
+DELETE /transactions/{id}
+
+## ▶️ Executando o Projeto
+### npm install
+### ng serve
+
+
+Acesse no navegador:
+
+http://localhost:4200
